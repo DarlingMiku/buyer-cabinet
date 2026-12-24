@@ -1,0 +1,17 @@
+node_modules
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+coverage
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode
+.idea
+docs/brief.md
+docs/source/

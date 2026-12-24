@@ -1,0 +1,26 @@
+$white: var(--theme-text, #eaeaea);
+$black: #000000;
+$black-800: var(--theme-surface, #222224);
+$gray-100: var(--theme-surface-muted, #3a3a3a);
+$gray-200: var(--theme-surface-inset, #171717); // светло-серый
+$gray-500: var(--theme-page, #212121); // neutral dark gray
+$gray-700: var(--theme-text-muted, #545a6e); // тёмно-серый с синим подтоном
+
+$blue-300: var(--theme-accent, #9eb3fe); // светлый синий
+$blue-400: var(--theme-accent, #92a5ff); // ещё один средне-светлый
+$blue-600: #3d67fd; // основной яркий синий
+$blue-700: var(--theme-accent, #46599d); // промежуточный тёмно-синий
+$blue-800: #2748bc; // тёмно-синий
+$green-200: var(--theme-success, #7cdbbd); // светлая мята
+$green-250: var(--theme-success, #9ee8d1); // мягкая мята
+$green-300: var(--theme-teal, #8ad4d4); // светлый аква
+$green-350: var(--theme-teal, #87b8d1); // голубовато-зелёный
+$green-700: var(--theme-teal, #0b7979); // тёмный teal
+$yellow-400: var(--theme-warning, #c8b682); // тёплая охра
+$orange-300: var(--theme-warning, #ca8c78); // приглушённый персиковый
+$red-300: var(--theme-danger, #9b636c); // пыльно-розовый
+$violet-300: var(--theme-purple, #ba9ecb); // нежный фиолетовый
+$purple-500: var(--theme-purple, #7163ad); // глубокий фиолетовый
+$purple-600: #a855f7;
+
+$red: var(--theme-danger, #ff6565);
